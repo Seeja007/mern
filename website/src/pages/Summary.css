@@ -1,0 +1,102 @@
+/* 🌸 Cake Heaven Theme: Light Pink, Purple, Pale Green */
+
+.order-summary-page {
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff0f5; /* light pink background */
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+.page-title {
+  text-align: center;
+  color: #8b5cf6; /* soft purple */
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.orders-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.order-card {
+  background: #f3f0ff; /* pale lavender */
+  border: 2px solid #c4b5fd;
+  border-radius: 15px;
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.order-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(139, 92, 246, 0.3);
+}
+
+.order-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.order-header h3 {
+  color: #5b21b6;
+  font-size: 1.1rem;
+}
+
+.status {
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: white;
+}
+
+.status.pending {
+  background-color: #f59e0b;
+}
+
+
+
+.status.failed {
+  background-color: #ef4444; /* red */
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px 0;
+}
+
+li {
+  background: #e9d5ff;
+  border-radius: 8px;
+  padding: 6px 10px;
+  margin: 4px 0;
+}
+
+.no-orders {
+  text-align: center;
+  color: #9d4edd;
+  font-size: 1.1rem;
+  background: #fef3ff;
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.error-text {
+  text-align: center;
+  color: red;
+  font-weight: 500;
+}
+
+.loader {
+  text-align: center;
+  padding: 50px;
+  color: #8b5cf6;
+  font-size: 1.3rem;
+}

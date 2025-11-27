@@ -1,0 +1,73 @@
+.orders-section {
+  background-color: #ffe6f0;
+  padding: 40px 20px;
+}
+
+.orders-section h2 {
+  text-align: center;
+  color: #8c1f47;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+
+/* Grid layout: 3 cards per row */
+.orders-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+/* Card styling */
+.order-card {
+  background-color: #fff0f5;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.order-card img {
+  height: 220px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Title */
+.order-card h5 {
+  margin-top: 1rem;
+  color: #b30059;
+  font-size: 1.2rem;
+}
+
+/* Price */
+.order-card p {
+  margin: 0.5rem 0 1rem;
+  color: #4d2c3d;
+  font-size: 1rem;
+}
+
+/* Button */
+.order-card button {
+  background-color: #ff6699;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.order-card button:hover {
+  background-color: #e6005c;
+}

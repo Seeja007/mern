@@ -1,0 +1,23 @@
+/* src/components/CakePreview.css */
+
+.cake-preview-container {
+  width: 100%;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.cake-preview-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #5a3e36;
+  margin-bottom: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.konva-stage {
+  margin: 0 auto;
+  display: block;
+  background-color: #fffaf5;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}

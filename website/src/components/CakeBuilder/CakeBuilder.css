@@ -1,0 +1,159 @@
+/* CakeBuilder.css */
+
+/* Page background */
+.cakebuilder-container {
+  background-color: #fce7f3; /* light pink */
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main card */
+.cakebuilder-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  width: 100%;
+  max-width: 700px;
+}
+
+/* Title */
+.cakebuilder-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  text-align: center;
+  color: #be185d; /* pink-700 */
+  margin-bottom: 2rem;
+  font-family: Georgia, serif;
+  letter-spacing: -0.5px;
+}
+
+/* Status message box */
+.cakebuilder-status {
+  padding: 1rem;
+  border-radius: 0.75rem;
+  text-align: center;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.cakebuilder-status.sending {
+  background: #dbeafe;
+  color: #1e3a8a;
+}
+
+.cakebuilder-status.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.cakebuilder-status.error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* Labels */
+.cakebuilder-label {
+  display: block;
+  color: #be185d;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Inputs & textarea */
+.cakebuilder-input,
+.cakebuilder-select,
+.cakebuilder-textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #f9a8d4;
+  border-radius: 0.5rem;
+  box-shadow: inset 0 2px 6px rgba(0,0,0,0.05);
+  transition: all 0.3s;
+}
+
+.cakebuilder-input:focus,
+.cakebuilder-select:focus,
+.cakebuilder-textarea:focus {
+  outline: none;
+  border-color: #ec4899;
+  box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.3);
+}
+
+.cakebuilder-textarea {
+  resize: none;
+}
+
+/* Option buttons */
+.cakebuilder-option {
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.cakebuilder-option.default {
+  background: #fbcfe8;
+  color: #831843;
+}
+
+.cakebuilder-option.default:hover {
+  background: #f9a8d4;
+}
+
+.cakebuilder-option.selected {
+  background: #db2777;
+  color: #fff;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+/* Buttons */
+.cakebuilder-actions {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.cakebuilder-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.cakebuilder-btn.send {
+  background: #db2777;
+  color: #fff;
+}
+
+.cakebuilder-btn.send:hover {
+  background: #be185d;
+}
+
+.cakebuilder-btn.send:disabled {
+  background: #f472b6;
+  cursor: not-allowed;
+}
+
+.cakebuilder-btn.reset {
+  background: #ddd6fe;
+  color: #4c1d95;
+}
+
+.cakebuilder-btn.reset:hover {
+  background: #c4b5fd;
+}
+
+.cakebuilder-btn:active {
+  transform: scale(0.95);
+}

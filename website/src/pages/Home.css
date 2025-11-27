@@ -1,0 +1,139 @@
+/* 🌸 General Page Styling */
+.home-section {
+  font-family: "Poppins", sans-serif;
+  color: #000; /* all text black */
+  background: linear-gradient(to bottom, #ffe4e6, #fff0f5); /* light pink gradient */
+  overflow-x: hidden;
+  min-height: 100vh;
+  padding: 0 20px;
+}
+
+/* 🎉 Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  color: #000; /* black text */
+}
+
+.hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  text-shadow: none; /* no shadow for black text */
+  margin: 0;
+}
+
+.hero-subtitle {
+  font-size: 1.3rem;
+  margin-top: 10px;
+  font-weight: 400;
+  text-shadow: none;
+}
+
+.hero-btn {
+  margin-top: 20px;
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  background: #ff4d6d;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hero-btn:hover {
+  background: #e63e5f;
+  transform: scale(1.05);
+}
+
+/* 🎂 Carousel */
+.carousel-inner img {
+  height: 700px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Add spacing below carousel */
+#cakeCarousel {
+  margin-bottom: 80px; /* space between carousel and footer */
+}
+
+.carousel-caption {
+  background: rgba(255, 255, 255, 0.7); /* light overlay */
+  border-radius: 12px;
+  padding: 15px 25px;
+}
+
+.carousel-caption h5 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #000; /* black text */
+}
+
+.carousel-caption p {
+  font-size: 1.1rem;
+  color: #000; /* black text */
+}
+
+/* 🍰 About Section Text */
+.home-description {
+  margin-top: 60px;
+  text-align: center;
+  padding: 20px;
+  color: #000; /* black text */
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  text-shadow: none;
+}
+
+.section-text {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #000; /* black text */
+  max-width: 900px;
+  margin: auto;
+  text-shadow: none;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .hero {
+    padding: 70px 15px;
+  }
+
+  .hero-title {
+    font-size: 2.2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .carousel-inner img {
+    height: 300px;
+  }
+
+  .section-title {
+    font-size: 1.6rem;
+  }
+
+  .section-text {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-btn {
+    padding: 10px 20px;
+    font-size: 1rem;
+  }
+}
